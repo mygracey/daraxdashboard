@@ -340,3 +340,26 @@
 
 
 }
+
+
+@media(max-width:600px) {
+    .dashboard {
+        max-width: 600px;
+    }
+
+
+    .dashboard .main-area .banner .welcome-text h1 {
+        font-size: 1.2rem;
+        margin-left: 1rem;
+    }
+
+    .dashboard .main-area .banner .welcome-text p {
+        font-size: 0.9rem;
+        width: 300px;
+        margin-left: 1rem;
+    }
+
+    .dashboard .main-area .banner .welcome-text img {
+        margin-left: 1rem;
+    }
+}
