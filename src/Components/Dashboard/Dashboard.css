@@ -1,0 +1,342 @@
+.dashboard {
+    width: 100vw;
+    min-height: fit-content;
+    display: flex;
+    justify-content: center;
+    background: yellowgreen;
+    padding-top: 4rem;
+
+}
+
+.dashboard .studentName {
+    color: gold;
+}
+
+.dashboard .sidebar .daraxlogo {
+    border-radius: 0.5rem;
+    margin-top: 1rem;
+}
+
+.dashboard .sidebar {
+    width: 250px;
+    background: greenyellow;
+}
+
+.dashboard .main-area {
+    flex: 1;
+    background: lightgoldenrodyellow;
+    min-height: fit-content;
+}
+
+.dashboard .main-area .banner {
+    display: flex;
+    min-height: 40vh;
+    justify-content: center;
+}
+
+.dashboard .main-area .banner .welcome-text {
+    width: 70%;
+
+    background: linear-gradient(rgba(0, 0, 0, 0.5)), url(../../assets/background3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-left: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+}
+
+.dashboard .main-area .banner .welcome-text .smiley-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.dashboard .main-area .banner .welcome-text h1 {
+    color: white;
+    font-size: 2.5rem;
+    text-shadow: 0 0 2px black;
+}
+
+.dashboard .main-area .banner .welcome-text p {
+    font-size: 1rem;
+    color: whitesmoke;
+    text-shadow: 0 0 1px rgb(0, 0, 0);
+    max-width: 700px;
+    line-height: 1.4;
+}
+
+.dashboard .main-area .banner .user-profile {
+    width: 30%;
+    background: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.dashboard .main-area .banner .user-profile ul li {
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: silver;
+}
+
+.dashboard .main-area .banner .user-profile h3 {
+    color: white;
+}
+
+.dashboard .main-area .information-box {
+    width: 100%;
+    min-height: 60vh;
+    display: flex;
+    justify-content: center;
+    margin: 0.5rem;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper {
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    margin-right: 0.5rem;
+
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card {
+
+    height: 200px;
+    background: green;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card1 {
+    background: green;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card2 {
+    background: orange;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card3 {
+    background: orangered;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card4 {
+    background: gold;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .dash-icon {
+    font-size: 4rem;
+}
+
+
+.dashboard .main-area .information-box .left-card-wrapper .dash-icon2 {
+    font-size: 1.5rem;
+}
+
+
+.dashboard .main-area .information-box .left-card-wrapper .card1:nth-child(1) .dash-icon {
+    color: greenyellow;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card1 .circle-icon1 {
+    color: greenyellow;
+    cursor: pointer;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .text1 {
+    color: greenyellow;
+}
+
+
+.dashboard .main-area .information-box .left-card-wrapper .card2:nth-child(2) .dash-icon {
+    color: rgb(192, 55, 5);
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card2 .circle-icon2 {
+    color: rgb(192, 55, 5);
+    cursor: pointer;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .text2 {
+    color: rgb(192, 55, 5);
+}
+
+
+
+.dashboard .main-area .information-box .left-card-wrapper .card3:nth-child(3) .dash-icon {
+    color: yellow;
+
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card3 .circle-icon3 {
+    color: yellow;
+    cursor: pointer;
+
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .text3 {
+    color: yellow;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card4:nth-child(4) .dash-icon {
+    color: rgb(179, 131, 11);
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .card4 .circle-icon4 {
+    color: rgb(179, 131, 11);
+    cursor: pointer;
+}
+
+.dashboard .main-area .information-box .left-card-wrapper .text4 {
+    color: rgb(179, 131, 11);
+}
+
+.dashboard .main-area .information-box .right-card-wrapper {
+    width: 30%;
+    background: linear-gradient(rgba(0, 0, 0, 0.6)), url(../../assets/starliteInternationalSchool.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard .main-area .information-box .right-card-wrapper h3 {
+    color: yellow;
+    transform: rotate(-45deg);
+}
+
+.sidebar {
+    padding: 0 1rem;
+}
+
+.sidebar ul li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    color: hsl(69, 44%, 23%);
+    transition: 0.5s ease;
+    cursor: pointer;
+
+}
+
+.sidebar ul li p:hover {
+    color: black;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+
+.sidebar ul li p {
+    flex: 30px;
+}
+
+.sidebar ul li .sidebar-icon {
+    font-size: 1.5rem;
+    color: hsl(69, 44%, 23%);
+    transition: 0.2s ease;
+}
+
+.sidebar ul li .sidebar-icon:hover {
+    font-size: 1.7rem;
+    color: black;
+}
+
+@media(max-width:1280px) {
+    .dashboard {
+        max-width: 1280px;
+    }
+
+    .dashboard .information-box {
+        max-width: 100%;
+    }
+
+    .dashboard .main-area .information-box .left-card-wrapper .card {
+        height: 300px;
+    }
+
+    .dashboard .main-area .information-box .right-card-wrapper {
+        width: 45%;
+    }
+
+
+
+}
+
+
+@media(max-width:1024px) {
+    .dashboard {
+        max-width: 1024px;
+    }
+
+    .dashboard .main-area .banner {
+        flex-direction: column;
+    }
+
+    .dashboard .main-area .banner .welcome-text {
+        width: 100%;
+        height: 30vh;
+        /* padding: 1rem; */
+    }
+
+    .dashboard .main-area .banner .welcome-text h1 {
+        font-size: 1.5rem;
+    }
+
+    .dashboard .main-area .banner .user-profile {
+        width: 100%;
+        padding: 1rem 1rem;
+    }
+
+    .dashboard .main-area .information-box .left-card-wrapper {
+        width: 100%;
+        padding-right: 0.5rem;
+    }
+
+    .dashboard .main-area .information-box .right-card-wrapper {
+        display: none;
+    }
+}
+
+
+@media(max-width:800px) {
+    .dashboard {
+        max-width: 800px;
+    }
+
+    .dashboard .sidebar {
+        display: none;
+    }
+
+    .dashboard .main-area .information-box .left-card-wrapper .card {
+        height: 200px;
+    }
+
+    .dashboard .main-area .information-box .left-card-wrapper {
+        height: fit-content;
+    }
+
+    .dashboard .main-area .information-box {
+        min-height: fit-content;
+    }
+
+
+}
